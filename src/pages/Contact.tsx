@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Send, Calendar, Globe, Linkedin, Twitter, Instagram } from 'lucide-react';
+import { Send, Calendar, Globe, Linkedin, Twitter, Instagram } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
